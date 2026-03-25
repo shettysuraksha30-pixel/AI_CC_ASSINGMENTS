@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # Load dataset
-data = pd.read_csv("Student Attitude and Behavior.csv")
+data = pd.read_csv("C:\Users\Suraj Shetty\Desktop\ALML INTERNSHIP ASSIGNMENTS\assignment8\student.csv")
 
 # 1️⃣ Bar Chart – Department Distribution
 dept_counts = data['Department'].value_counts()

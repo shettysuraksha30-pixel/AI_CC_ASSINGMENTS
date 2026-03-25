@@ -6,7 +6,7 @@ Description : Perform K-Means clustering on a mall dataset and describe customer
 
 import pandas as pd
 from sklearn.cluster import KMeans
-data = pd.read_csv(r"C:\Users\nithy\OneDrive\Documents\AI_with_CC\ASSIGNMENT16-CUSTOMER SEGMENTATION\Mall_Customers.csv")
+data = pd.read_csv(r"C:\Users\Suraj Shetty\Desktop\ALML INTERNSHIP ASSIGNMENTS\assignment17\mall customers.csv")
 print("Top 5 Rows:")
 print(data.head())
 X = data[['Annual Income (k$)', 'Spending Score (1-100)']]

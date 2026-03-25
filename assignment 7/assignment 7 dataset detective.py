@@ -4,7 +4,7 @@ Description : Load a dataset, display top rows, find highest value column, count
 import pandas as pd
 
 # Load the dataset
-data = pd.read_csv("C:\\Users\\akshi\\OneDrive\\Desktop\\AIML INTERNSHIP ASSIGNMENTS\\Assignment7\\Student Attitude and Behavior.csv")
+data = pd.read_csv("C:\Users\Suraj Shetty\Downloads\AIML-ASSIGNMENTS-main\AIML-ASSIGNMENTS-main\Assignment8-STORY TELLING WITH GRAPH\Student Attitude and Behavior.csv")
 
 # Display top 5 rows
 print("Top 5 Rows of Dataset")
