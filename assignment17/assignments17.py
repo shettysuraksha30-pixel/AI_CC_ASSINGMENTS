@@ -10,7 +10,7 @@ data = pd.read_csv(r"C:\Users\Suraj Shetty\Desktop\ALML INTERNSHIP ASSIGNMENTS\a
 print("Top 5 Rows:")
 print(data.head())
 X = data[['Annual Income (k$)', 'Spending Score (1-100)']]
-kmeans = KMeans(n_clusters=5, random_state=42)
+kmeans = KMeans(n_clusters=git remote remove origin5, random_state=42)
 data['Cluster'] = kmeans.fit_predict(X)
 print("\nClustered Data:")
 print(data.head())
